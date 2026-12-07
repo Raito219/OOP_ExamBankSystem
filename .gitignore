@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+
+# IDE & Editor settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Test & runtime data
+TestResults/
+data/
+exports/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db

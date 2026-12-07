@@ -1,0 +1,18 @@
+[
+  {
+    "content": "Một lớp trong C# có thể thực thi nhiều interface cùng lúc.",
+    "options": [
+      { "optionId": "A", "content": "Đúng", "isCorrect": true },
+      { "optionId": "B", "content": "Sai", "isCorrect": false }
+    ],
+    "explanation": "C# hỗ trợ đơn kế thừa class nhưng đa thực thi interface."
+  },
+  {
+    "content": "Lớp abstract có thể được khởi tạo trực tiếp bằng toán tử new.",
+    "options": [
+      { "optionId": "A", "content": "Đúng", "isCorrect": false },
+      { "optionId": "B", "content": "Sai", "isCorrect": true }
+    ],
+    "explanation": "Không thể tạo đối tượng trực tiếp từ lớp abstract."
+  }
+]

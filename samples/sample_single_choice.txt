@@ -1,0 +1,20 @@
+Q: Access modifier nào cho phép truy cập từ mọi lớp trong cùng assembly nhưng không từ assembly khác?
+A: public
+*B: internal
+C: protected
+D: private
+EXPLAIN: internal giới hạn phạm vi truy cập trong cùng một assembly (project).
+
+Q: Từ khóa nào dùng để ngăn không cho một lớp bị kế thừa trong C#?
+A: static
+B: readonly
+*C: sealed
+D: abstract
+EXPLAIN: sealed class không thể làm lớp cơ sở cho bất kỳ lớp nào khác.
+
+Q: Kiểu nào dưới đây là kiểu giá trị (Value Type) trong C#?
+A: class
+B: interface
+C: string
+*D: struct
+EXPLAIN: struct là kiểu giá trị, sao chép toàn bộ dữ liệu khi gán.
