@@ -11,8 +11,9 @@ obj/
 
 # Test & runtime data
 TestResults/
-data/
-exports/
+# data/
+exports/*
+!exports/.gitkeep
 *.tmp
 
 # OS files

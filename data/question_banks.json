@@ -1,0 +1,99 @@
+[
+  {
+    "Id": "BANK-2937e7d0931e41b9a6c810bd0b901ea4",
+    "Name": "\u0110\u1EC1 1",
+    "CreatedAt": "2026-12-15T00:19:37.1060163Z",
+    "Questions": [
+      {
+        "$type": "SingleChoice",
+        "Type": "SingleChoice",
+        "Id": "Q-02fbb52e77e245458d191b8196d53702",
+        "BankId": "BANK-2937e7d0931e41b9a6c810bd0b901ea4",
+        "Content": "Access modifier n\u00E0o cho ph\u00E9p truy c\u1EADp t\u1EEB m\u1ECDi l\u1EDBp trong c\u00F9ng assembly nh\u01B0ng kh\u00F4ng t\u1EEB assembly kh\u00E1c?",
+        "Explanation": "internal gi\u1EDBi h\u1EA1n ph\u1EA1m vi truy c\u1EADp trong c\u00F9ng m\u1ED9t assembly (project).",
+        "Options": [
+          {
+            "OptionId": "A",
+            "Content": "public",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "B",
+            "Content": "internal",
+            "IsCorrect": true
+          },
+          {
+            "OptionId": "C",
+            "Content": "protected",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "D",
+            "Content": "private",
+            "IsCorrect": false
+          }
+        ]
+      },
+      {
+        "$type": "SingleChoice",
+        "Type": "SingleChoice",
+        "Id": "Q-49c40cdbc5f54f10af04151876846eb0",
+        "BankId": "BANK-2937e7d0931e41b9a6c810bd0b901ea4",
+        "Content": "T\u1EEB kh\u00F3a n\u00E0o d\u00F9ng \u0111\u1EC3 ng\u0103n kh\u00F4ng cho m\u1ED9t l\u1EDBp b\u1ECB k\u1EBF th\u1EEBa trong C#?",
+        "Explanation": "sealed class kh\u00F4ng th\u1EC3 l\u00E0m l\u1EDBp c\u01A1 s\u1EDF cho b\u1EA5t k\u1EF3 l\u1EDBp n\u00E0o kh\u00E1c.",
+        "Options": [
+          {
+            "OptionId": "A",
+            "Content": "static",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "B",
+            "Content": "readonly",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "C",
+            "Content": "sealed",
+            "IsCorrect": true
+          },
+          {
+            "OptionId": "D",
+            "Content": "abstract",
+            "IsCorrect": false
+          }
+        ]
+      },
+      {
+        "$type": "SingleChoice",
+        "Type": "SingleChoice",
+        "Id": "Q-968b8059a44f4cae90ff3b01957a7ade",
+        "BankId": "BANK-2937e7d0931e41b9a6c810bd0b901ea4",
+        "Content": "Ki\u1EC3u n\u00E0o d\u01B0\u1EDBi \u0111\u00E2y l\u00E0 ki\u1EC3u gi\u00E1 tr\u1ECB (Value Type) trong C#?",
+        "Explanation": "struct l\u00E0 ki\u1EC3u gi\u00E1 tr\u1ECB, sao ch\u00E9p to\u00E0n b\u1ED9 d\u1EEF li\u1EC7u khi g\u00E1n.",
+        "Options": [
+          {
+            "OptionId": "A",
+            "Content": "class",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "B",
+            "Content": "interface",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "C",
+            "Content": "string",
+            "IsCorrect": false
+          },
+          {
+            "OptionId": "D",
+            "Content": "struct",
+            "IsCorrect": true
+          }
+        ]
+      }
+    ]
+  }
+]
