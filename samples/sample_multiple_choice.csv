@@ -1,0 +1,3 @@
+Content,Options,CorrectOptionIds,Explanation
+"Chọn các nguyên lý cơ bản của OOP:","A:Đóng gói (Encapsulation)|B:Đa hình (Polymorphism)|C:Biên dịch JIT|D:Kế thừa (Inheritance)",A;B;D,"Bốn trụ cột OOP gồm Đóng gói, Kế thừa, Đa hình, Trừu tượng."
+"Trong C#, toán tử logic hoặc bitwise OR gồm ký hiệu nào?","A:\||B:\|\||C:&&|D:^",A;B,"Toán tử | là bitwise OR và || là logical OR."
